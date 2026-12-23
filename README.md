@@ -1,6 +1,6 @@
 # TMKOC Sequential YouTube Downloader
 
-A custom Python tool built with `yt-dlp` to sequentially download *Taarak Mehta Ka Ooltah Chashmah* (TMKOC) episodes from YouTube using structured metadata (`episodes.json` / `data.zip`), complete with automatic backup-link fallback, resume tracking, and a multi-stage retry script for stubborn or rate-limited episodes.
+A custom Python tool built with `yt-dlp` to sequentially download *Taarak Mehta Ka Ooltah Chashmah* (TMKOC) episodes from YouTube using structured metadata (`episodes.json`), complete with automatic backup-link fallback, resume tracking, and a multi-stage retry script for stubborn or rate-limited episodes.
 
 ---
 
