@@ -30,7 +30,6 @@ pip install -U "yt-dlp[default]"
 
 ```text
 .
-├── data.zip                    # Original archive containing data/episodes.json
 ├── episodes.json               # Standalone episode metadata (optional if using data.zip)
 ├── tmkoc_downloader.py         # Main sequential downloader
 ├── retry_failed.py             # Multi-stage retry & search fallback script
@@ -57,7 +56,7 @@ Open `tmkoc_downloader.py` and adjust the constants at the top as needed:
 ## Usage
 
 ### 1. Run the Main Downloader
-Place `data.zip` (or `episodes.json`) in the project directory and run:
+Place `downloaded.zip` (or `episodes.json`) in the project directory and run:
 
 ```bash
 python tmkoc_downloader.py
