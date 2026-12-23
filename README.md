@@ -4,6 +4,12 @@ A custom Python tool built with `yt-dlp` to sequentially download *Taarak Mehta 
 
 ---
 
+## Why Stop at Episode 2300?
+
+By default, this downloader is capped at **Episode 2300** because it marks the end of the classic era—right before **Daya (Disha Vakani) went on her maternity break** and exited the show. Stopping here captures the complete original Gada household dynamic and peak ensemble chemistry without the later cast changes and tonal shift.
+
+---
+
 ## Features
 
 - **Sequential Episode Downloading:** Downloads episodes in order with zero-padded filenames (`EP0001 - Title.mp4`) so they stay properly sorted in any file manager.
